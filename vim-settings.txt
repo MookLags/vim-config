@@ -1,0 +1,12 @@
+set tabstop=2
+set shiftwidth=2
+set expandtab
+set path+=**
+set wildmenu
+
+colorscheme ron
+
+set autoindent
+
+set number
+set relativenumber
